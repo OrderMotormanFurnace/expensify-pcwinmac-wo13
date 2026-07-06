@@ -1,4 +1,4 @@
-# 
+# Automático Expensify extensões para Mac OS | Leve Expensify extensões para PC Windows. Com backups automáticos e criptografia de PDF — otimizado para máximo desempenho em cada plataforma.
 
 
 
